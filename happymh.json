@@ -1,0 +1,25 @@
+{
+  "name": "嗨皮漫画",
+  "url": "https://m.happymh.com",
+  "search": {
+    "url": "https://m.happymh.com/search?keyword={{key}}",
+    "list": ".css-1gxofb3-someTips ~ div a",  
+    "name": "img@alt",
+    "cover": "img@src",
+    "detail": "@href"
+  },
+  "detail": {
+    "name": "h1",
+    "cover": "img@src",
+    "desc": ".css-9l3uo3",
+    "chapter": {
+      "list": "ul li a",
+      "name": "a",
+      "url": "@href"
+    }
+  },
+  "chapter": {
+    "url": "{{url}}",
+    "list": "img[id^='scan']@src"
+  }
+}
